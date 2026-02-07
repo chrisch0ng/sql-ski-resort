@@ -1,0 +1,84 @@
+(c) Copyright IBM Corporation 1993,2007
+Command Line Processor for DB2 Client 11.5.8.0
+
+You can issue database manager commands and SQL statements from the command 
+prompt. For example:
+    db2 => connect to sample
+    db2 => bind sample.bnd
+
+For general help, type: ?.
+For command help, type: ? command, where command can be
+the first few keywords of a database manager command. For example:
+ ? CATALOG DATABASE for help on the CATALOG DATABASE command
+ ? CATALOG          for help on all of the CATALOG commands.
+
+To exit db2 interactive mode, type QUIT at the command prompt. Outside 
+interactive mode, all commands must be prefixed with 'db2'.
+To list the current command option settings, type LIST COMMAND OPTIONS.
+
+For more detailed help, refer to the Online Reference Manual.
+
+db2 => db2 => db2 => db2 => db2 => CONNECT TO COMP421
+
+   Database Connection Information
+
+ Database server        = DB2/LINUXX8664 11.5.8.0
+ SQL authorization ID   = CS421G36
+ Local database alias   = COMP421
+
+
+db2 => db2 => db2 => db2 => db2 => db2 => db2 => DROP TABLE skier_reservation 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE skier_account 
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => DROP TABLE reservation_restaurant 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE reservation_lodging 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE lesson_skier 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE instructor_lesson
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => DROP TABLE rental_equipment 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE lesson 
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => DROP TABLE instructor 
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => DROP TABLE restaurant 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE rooms
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE lodging 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE seasonal
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE daypass
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE ticket 
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => DROP TABLE skier 
+DB20000I  The SQL command completed successfully.
+
+db2 => DROP TABLE reservation 
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => DROP TABLE account 
+DB20000I  The SQL command completed successfully.
+
+db2 => db2 => 
